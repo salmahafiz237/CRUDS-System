@@ -20,18 +20,20 @@
     <div>
       <!-- product name -->
       <div class="form-floating mb-4">
-        <input type="text" class="form-control" id="productName" placeholder="">
+        <input type="text" class="form-control" oninput="validateAllInput(this)" id="productName" placeholder="">
+        <p class="alert alert-danger mt-1 d-none" id="nameAlert">At Least 3 characters</p>
         <label for="productName">Product Name: </label>
       </div>
 
       <div class="form-floating mb-4">
-        <input type="text" class="form-control" id="productPrice" placeholder="productPrice">
+        <input type="text" class="form-control" id="productPrice" oninput="validateAllInput(this)" placeholder="productPrice">
+        <p class="alert alert-danger mt-1 d-none" id="priceAlert">just only two numbers after dot</p>
         <label for="productPrice">Product Price: </label>
       </div>
 
       <div class="form-floating mb-4">
-        <input type="text" list="category" autocomplete="off" class="form-control" id="productCategory"
-          placeholder="productCategory">
+        <input type="text" list="category" oninput="validateAllInput(this)" autocomplete="off" class="form-control" id="productCategory" placeholder="productCategory">
+        <p class="alert alert-danger mt-1 d-none" id="priceCategory">Enter Tv | Screen | Labtop | Mobile</p>
         <label for="productCategory">Product Category: </label>
 
         <datalist id="category">
@@ -43,14 +45,16 @@
       </div>
 
       <div class="form-floating mb-4">
-        <input type="file" autocomplete="off" class="form-control" id="productImage" placeholder="productImage">
+        <input type="file" autocomplete="off" onchange="validateAllInput(this)" class="form-control" id="productImage" placeholder="productImage">
+        <p class="alert alert-danger mt-1 d-none" id="priceImage">Enter an PNG OR JPG Image</p>
         <label for="productImage">Product Image: </label>
 
       </div>
 
       <div class="form-floating mb-4">
-        <textarea type="file" autocomplete="off" class="form-control" id="productDescription"
+        <textarea type="file" autocomplete="off" oninput="validateAllInput(this)" class="form-control" id="productDescription"
           placeholder="productDescription"></textarea>
+          <p class="alert alert-danger mt-1 d-none" id="priceDescription">At Least 3 characters</p>
         <label for="productDescription">Product Description: </label>
 
       </div>
@@ -62,88 +66,12 @@
   </div>
   <div class="container py-4">
     <h3 class="py-1">Search By Name</h3>
-    <input type="text" oninput="searchByName(this)" class="form-control" id="search" placeholder="search">
+    <input type="text" oninput="displayAllProducts(this)" class="form-control" id="search" placeholder="search">
   </div>
 
   <div class="container">
     <div class="row g-4" id="rowData">
 
-      <!-- <div class="col-md-3">
-        <div class="card">
-          <img src="images/p-1.jpg" class="card-img-top" alt="...">
-          <div class="card-body">
-            <h5 class="card-title">Card title</h5>
-            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
-              content.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-3">
-        <div class="card">
-          <img src="images/p-1.jpg" class="card-img-top" alt="...">
-          <div class="card-body">
-            <h5 class="card-title">Card title</h5>
-            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
-              content.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-3">
-        <div class="card">
-          <img src="images/p-1.jpg" class="card-img-top" alt="...">
-          <div class="card-body">
-            <h5 class="card-title">Card title</h5>
-            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
-              content.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-3">
-        <div class="card">
-          <img src="images/p-1.jpg" class="card-img-top" alt="...">
-          <div class="card-body">
-            <h5 class="card-title">Card title</h5>
-            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
-              content.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-3">
-        <div class="card">
-          <img src="images/p-1.jpg" class="card-img-top" alt="...">
-          <div class="card-body">
-            <h5 class="card-title">Card title</h5>
-            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
-              content.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-3">
-        <div class="card">
-          <img src="images/p-1.jpg" class="card-img-top" alt="...">
-          <div class="card-body">
-            <h5 class="card-title">Card title</h5>
-            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
-              content.</p>
-          </div>
-        </div>
-      </div>
-      
-      <div class="col-md-3">
-        <div class="card">
-          <img src="images/p-1.jpg" class="card-img-top" alt="...">
-          <div class="card-body">
-            <h5 class="card-title">Card title</h5>
-            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
-              content.</p>
-          </div>
-        </div>
-      </div> -->
     </div>
   </div>
 
